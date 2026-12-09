@@ -17,7 +17,7 @@ export type PlaceFormInitial = {
 
 type Props = {maxMb?: number;
   // diğer mevcut alanlarınız burada kalır
-}; initial?: PlaceFormInitial };
+; initial?: PlaceFormInitial };
 
 const emptyQuestion = (): TestQuestion => ({
   question: "",
